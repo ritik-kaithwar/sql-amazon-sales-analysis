@@ -1,4 +1,4 @@
-### Case Study: Amazon Sales Data Analysis
+## Case Study: Amazon Sales Data Analysis
 
 This repository contains a comprehensive SQL-based data analysis project focused on understanding the sales performance of Amazon's branches. The project was executed using MySQL Workbench to clean, analyze, and derive actionable insights from a transactional sales dataset.
 
